@@ -1,0 +1,210 @@
+QUESTAO: O controle do usuário e liberdade no design de interação é importante porque:
+A: O usuário não deve ter controle sobre o sistema
+B: O usuário deve poder desfazer ações facilmente
+C: O sistema deve funcionar automaticamente sem interação
+D: O sistema deve limitar ao máximo as opções do usuário
+GABARITO: B
+---
+QUESTAO: A correspondência entre o sistema e o mundo real no design de interação implica:
+A: Usar linguagem e conceitos familiares ao usuário
+B: Criar interfaces sem relação com a realidade do usuário
+C: Desenvolver interfaces que exijam conhecimentos técnicos avançados
+D: Simular situações fictícias para treinar o usuário
+GABARITO: A
+---
+QUESTAO: Um sistema que segue o princípio de consistência e padrões:
+A: Mantém aparência e comportamento uniformes para facilitar o uso
+B: Altera as interfaces dependendo do humor do usuário
+C: Muda de comportamento regularmente para manter o usuário alerta
+D: Exige que o usuário memorize comandos complexos
+GABARITO: A
+---
+QUESTAO: O reuso de software é vantajoso porque:
+A: Dispensa a necessidade de atualizações futuras
+B: Elimina a necessidade de testes de qualidade
+C: Exclui a necessidade de documentação
+D: Reduz o esforço e tempo de desenvolvimento
+GABARITO: D
+---
+QUESTAO: A arquitetura de software é responsável por:
+A: Controlar o hardware da empresa
+B: Implementar soluções de marketing digital
+C: Definir a estrutura geral do software, incluindo componentes, interfaces e relacionamentos
+D: Desenvolver novos negócios para a empresa
+GABARITO: C
+---
+QUESTAO: Um dos princípios de desenho na arquitetura de software é:
+A: Controle total de todas as operações da empresa
+B: Simplicidade e flexibilidade no desenvolvimento
+C: Desenvolvimento contínuo de todos os setores
+D: Exclusividade de acesso aos servidores
+GABARITO: B
+---
+QUESTAO: A componentização no desenvolvimento de software se refere a:
+A: Criar um software único e indivisível
+B: Integrar todas as funções em um único componente
+C: Eliminar a necessidade de reuso no desenvolvimento
+D: Dividir o código em módulos independentes e reutilizáveis
+GABARITO: D
+---
+QUESTAO: No design de interação, o princípio de visibilidade do status do sistema se refere a:
+A: Ocultar informações críticas do usuário para evitar confusão
+B: Informar ao usuário o que está acontecendo no sistema
+C: Garantir que o sistema opere sem qualquer interação do usuário
+D: Tornar todos os processos do sistema invisíveis ao usuário
+GABARITO: B
+---
+QUESTAO: A abstração é uma característica essencial no reuso de software porque:
+A: Reduz a eficiência do software
+B: Impossibilita a integração de diferentes sistemas
+C: Permite que componentes sejam reutilizados em diferentes contextos
+D: Exige que todos os componentes sejam específicos a um sistema
+GABARITO: C
+---
+QUESTAO: A arquitetura corporativa tem como objetivo:
+A: Desenvolver produtos de marketing digital
+B: Alinhar a arquitetura da empresa com sua estratégia de negócios
+C: Automatizar todos os processos da empresa
+D: Criar novos sistemas operacionais
+GABARITO: B
+---
+QUESTAO: Qual é a principal característica dos bancos de dados NoSQL?
+A: Foco exclusivo em transações bancárias
+B: Estrutura rígida e organizada em tabelas
+C: Uso exclusivo de linguagens relacionais como SQL
+D: Flexibilidade para lidar com dados não estruturados
+GABARITO: D
+---
+QUESTAO: Qual a principal característica dos dados estruturados?
+A: São compostos apenas por áudio e vídeo
+B: São organizados em tabelas com linhas e colunas
+C: Não possuem estrutura definida
+D: São armazenados em arquivos JSON
+GABARITO: B
+---
+QUESTAO: O que é o padrão "Observer"?
+A: Garante a segurança dos dados em repouso
+B: Permite criar objetos sem especificar suas classes concretas
+C: Facilita a organização de grandes volumes de dados não estruturados
+D: Permite que objetos observadores sejam notificados quando o estado de outro objeto muda
+GABARITO: D
+---
+QUESTAO: No contexto de governança de dados, o que significa "Gestão da Qualidade de Dados"?
+A: Garantir que os dados sejam adequados para uso e evitar problemas como cadastros incompletos
+B: Aumentar a velocidade de consulta aos dados em tempo real
+C: Eliminar dados não utilizados
+D: Reduzir a complexidade dos bancos de dados relacionais
+GABARITO: A
+---
+QUESTAO: Qual é a principal vantagem do uso de APIs na integração de dados?
+A: Permitir comunicação entre diferentes sistemas
+B: Aumentar a complexidade da infraestrutura de dados
+C: Eliminar a necessidade de armazenar dados
+D: Facilitar o acesso indiscriminado a dados sensíveis
+GABARITO: A
+---
+QUESTAO: O que caracteriza um banco de dados transacional?
+A: É ideal para análise de grandes volumes de dados
+B: Armazena dados semiestruturados
+C: Realiza apenas consultas analíticas
+D: Registra transações em tempo real
+GABARITO: D
+---
+QUESTAO: O modelo DAMA-DMBOK2 destaca a importância de:
+A: Armazenamento de dados apenas em Data Lakes
+B: Exclusão de dados não estruturados para eficiência
+C: Uso exclusivo de bancos de dados relacionais
+D: Governança de dados como eixo central na gestão de dados
+GABARITO: D
+---
+QUESTAO: Qual das opções abaixo é uma medida essencial para segurança em ambientes de Big Data?
+A: Desativação de criptografia para melhorar o desempenho
+B: Revisão regular das permissões de acesso
+C: Compartilhamento aberto de todos os dados
+D: Uso de senhas simples para acesso rápido
+GABARITO: B
+---
+QUESTAO: Um exemplo de dado semiestruturado é:
+A: Tabela de um banco de dados relacional
+B: Arquivo de vídeo
+C: Documento JSON
+D: Texto armazenado em um Data Lake
+GABARITO: C
+---
+QUESTAO: Qual das seguintes tecnologias é comumente usada para streaming de dados?
+A: Microsoft Excel
+B: MySQL
+C: JSON
+D: Apache Kafka
+GABARITO: D
+---
+QUESTAO: Em uma arquitetura SOA, os serviços comunicam-se via:
+A: Barramento central (ESB)
+B: Estruturas rígidas de bancos de dados
+C: Arquivos estáticos sem interação externa
+D: Redes locais físicas
+GABARITO: A
+---
+QUESTAO: O que caracteriza um serviço independente em uma arquitetura de microsserviços?
+A: Necessidade de compartilhar banco de dados com outros serviços
+B: Capacidade de ser desenvolvido e testado separadamente
+C: Utilização obrigatória de uma única tecnologia
+D: Dependência de outros serviços para funcionar
+GABARITO: B
+---
+QUESTAO: A arquitetura SOA se caracteriza por:
+A: Depender exclusivamente de comunicação ponto a ponto
+B: Não permitir escalabilidade de sistemas
+C: Utilizar apenas tecnologias proprietárias
+D: Organizar funcionalidades como serviços autônomos e interoperáveis
+GABARITO: D
+---
+QUESTAO: Um exemplo de comunicação eficiente entre microsserviços é:
+A: Utilizar comunicação assíncrona via filas de mensagens
+B: Dependência direta entre todos os serviços para garantir funcionamento
+C: Utilizar apenas APIs internas sem documentá-las
+D: Centralizar todos os serviços em um único servidor
+GABARITO: A
+---
+QUESTAO: Na arquitetura SOA, a governança é importante para:
+A: Evitar a criação de novos serviços
+B: Impedir a reutilização de serviços
+C: Garantir a qualidade, segurança e conformidade dos serviços
+D: Limitar a comunicação entre serviços de diferentes sistemas
+GABARITO: C
+---
+QUESTAO: Um dos benefícios dos microsserviços é:
+A: Maior escalabilidade ao permitir que cada serviço seja dimensionado individualmente
+B: Exigir que todas as equipes utilizem as mesmas tecnologias
+C: Menor flexibilidade na escolha de tecnologias
+D: Necessidade de manter um único banco de dados para todos os serviços
+GABARITO: A
+---
+QUESTAO: Um exemplo de banco de dados em cache é:
+A: PostgreSQL
+B: Redis
+C: MongoDB
+D: Firebase
+GABARITO: B
+---
+QUESTAO: Qual é o principal objetivo de um banco de dados em tempo real?
+A: Facilitar a comunicação entre diferentes sistemas
+B: Executar consultas analíticas de longo prazo
+C: Fornecer respostas rápidas a mudanças constantes de dados
+D: Persistir grandes volumes de dados históricos
+GABARITO: C
+---
+QUESTAO: A comunicação entre microsserviços ocorre geralmente por:
+A: Protocolos internos sem documentação
+B: Banco de dados compartilhado entre todos os serviços
+C: APIs bem definidas
+D: Redes sem segurança
+GABARITO: C
+---
+QUESTAO: O que significa a "resiliência" em microsserviços?
+A: Garantir que um serviço dependa de todos os outros para funcionar
+B: Utilização de uma única linguagem de programação para todos os serviços
+C: Compartilhamento de banco de dados entre todos os serviços
+D: Capacidade de um serviço continuar funcionando apesar de falhas em outros
+GABARITO: D
+---

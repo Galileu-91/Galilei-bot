@@ -235,6 +235,15 @@ class MenuSimulado(View):
     @discord.ui.button(label="Teoria Geral dos Sistemas", emoji="🧠", style=discord.ButtonStyle.primary, row=1)
     async def btn8(self, it, btn): await self.preparar_sala(it, "Teoria Geral dos Sistemas.txt")
 
+    @discord.ui.button(label="Arquitetura de Software", emoji="🏗️", style=discord.ButtonStyle.primary, row=2)
+    async def btn9(self, it, btn): await self.preparar_sala(it, "Arquitetura de Software.txt")
+
+    @discord.ui.button(label="Auditoria de Sistemas", emoji="🛡️", style=discord.ButtonStyle.primary, row=2)
+    async def btn10(self, it, btn): await self.preparar_sala(it, "Auditoria de Sistemas.txt")
+
+    @discord.ui.button(label="Lógica de Programação", emoji="🧩", style=discord.ButtonStyle.primary, row=2)
+    async def btn11(self, it, btn): await self.preparar_sala(it, "Lógica de Programação.txt")
+
 
     async def preparar_sala(self, interaction, nome_arquivo):
         # 1. Cria a thread primeiro
@@ -369,9 +378,12 @@ async def menu(ctx):
             "📌 **DISCIPLINAS DISPONÍVEIS:**\n"
             "💻 `Algoritmos Para Programação`\n"
             "🖥️ `Arquitetura de Computadores`\n"
+            "🏗️ `Arquitetura de Software`\n"
+            "🛡️ `Auditoria de Sistemas`\n"
             "⚙️ `Engenharia de Software`\n"
             "🤖 `Inteligência Artificial`\n"
             "📊 `Introdução à Ciência de Dados`\n"
+            "🧩 `Lógica de Programação`\n"
             "🌐 `Rede de Computadores`\n"
             "🐧 `Sistemas Operacionais`\n"
             "🧠 `Teoria Geral dos Sistemas`\n\n"
