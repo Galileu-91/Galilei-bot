@@ -1,0 +1,114 @@
+QUESTAO: Escolha qual alternativa escreve corretamente a expressão a seguir: D = (B² - 4 x A x C) / Z
+A: D = (B * B) - ((4 * A * C) / Z)
+B: D = (B * B - 4 * A * C) / Z
+C: D = (B * B - 4 * A * C) * Z
+D: D = B * B - 4 * A * C / Z
+GABARITO: B
+---
+QUESTAO: Escolha qual alternativa escreve corretamente a expressão a seguir: M = C x (1 + B)²
+A: M = C * (1 + B) * 2
+B: M = C * (1 + B) * (1 + B)
+C: M = C * 1 + B * 2
+D: M = C * (1 + B) + (1 + B)
+GABARITO: B
+---
+QUESTAO: O pseudocódigo abaixo foi executado com os valores 9 e 4. Escolha qual resposta apresenta a tela fornecida no console: (real X, Y; inteiro P, Q; leia(X); leia(Y); P = X; Q = Y; escreva(P/Q); escreva(X/Y); escreva(P%Q))
+A: Forneça o primeiro valor 9 / Forneça o segundo valor 4 / 1 / 2 / 2.25
+B: Forneça o primeiro valor 9 / Forneça o segundo valor 4 / 2 / 2.25 / 1
+C: Forneça o primeiro valor 9 / Forneça o segundo valor 4 / 2 / 1 / 2.25
+D: Forneça o primeiro valor 9 / Forneça o segundo valor 4 / 2.25 / 2 / 1
+GABARITO: B
+---
+QUESTAO: O pseudocódigo de empréstimo calcula valor = (salario*0.70 + consult*0.30 + outrosRend*0.20)*0.5. Se valor >= 10000 oferece valor*4; senao se valor >= 5000 oferece valor*3. Qual a saída para os rendimentos 15000, 10000 e 8000?
+A: Você pode pegar empréstimos até 15100,00
+B: Você pode pegar empréstimos até 7550,00
+C: Você pode pegar empréstimos até 33000,00
+D: No momento, não temos empréstimos disponíveis
+GABARITO: A
+---
+QUESTAO: No pseudocódigo com logico A = verdadeiro e logico B = falso, quais são as 4 saídas de: (A == B), (A != B == A), (A ou B e B ou B), ((A ou B) e (B ou B))?
+A: falso / falso / verdadeiro / falso
+B: verdadeiro / falso / verdadeiro / verdadeiro
+C: falso / verdadeiro / verdadeiro / falso
+D: falso / falso / verdadeiro / verdadeiro
+GABARITO: C
+---
+QUESTAO: Com inteiro X = 10, Y = 10, Z = 15, quais as 7 saídas de: (X == Y), (X == Z), (X != Y), (X != Z), (X <= Y), (X <= Z), (X >= Y)?
+A: verdadeiro / falso / falso / verdadeiro / verdadeiro / falso / verdadeiro
+B: falso / verdadeiro / falso / verdadeiro / verdadeiro / verdadeiro / falso
+C: verdadeiro / falso / falso / verdadeiro / verdadeiro / verdadeiro / verdadeiro
+D: falso / verdadeiro / falso / verdadeiro / verdadeiro / falso / falso
+GABARITO: C
+---
+QUESTAO: No pseudocódigo escolha(res) onde R="Vermelho", G="Verde", B="Azul", caso 'A' escreve R e G, caso 'C' escreve B e G, caso 'M' escreve R e B. O que aparece ao digitar a letra M?
+A: Utilize as cores Vermelho e Azul
+B: Utilize as cores Azul e Verde
+C: Por favor, responda A, C ou M, em letras maiúsculas
+D: Utilize as cores R e B
+GABARITO: A
+---
+QUESTAO: Variáveis ______, que são aquelas definidas dentro de uma função e só podem ser utilizadas dentro desta função enquanto que Variáveis ______, que são definidas fora das funções, ou seja, ao iniciar o programa sendo, portanto, possível utilizar estas variáveis em qualquer local do programa ou em qualquer função.
+A: Locais ------ Globais
+B: Globais ----- Locais
+C: Locais ------ não locais
+D: Locais ------ Multilocais
+GABARITO: A
+---
+QUESTAO: ______ representam uma técnica muito utilizada para receber ou mostrar diversos valores do mesmo tipo.
+A: Variáveis sintaxadas
+B: Variáveis indentadas
+C: Variáveis inteiras
+D: Variáveis indexadas
+GABARITO: D
+---
+QUESTAO: Qual o valor de c apresentado no console após a execução do pseudocódigo (inteiro c = 1; enquanto (c <= 6) { escreva(c, " "); c = c + 1 }) após a frase "Os valores de C são: "?
+A: Os valores de c são: 1 2 3 4 5 6 7
+B: Os valores de c são: 1 2 3 4 5 6
+C: Os valores de c são: 0 1 2 3 4 5 6
+D: Os valores de c são: 0 1 2 3 4 5 6 7
+GABARITO: B
+---
+QUESTAO: A estrutura representada no Algoritmo tipo Fluxograma abaixo (c = 0 até 6 passo 2) é do tipo:
+IMAGEM: COLE_AQUI_O_LINK_DA_IMAGEM_Q4_TESTE3
+A: Para...de...até...contador
+B: Se...Então
+C: Faça...Enquanto
+D: Enquanto...Faça
+GABARITO: A
+---
+QUESTAO: A técnica de chamar uma função e enviar valores para serem utilizados na função chamada tem o nome de:
+A: Declaração de valores
+B: Passagem de valores
+C: Envio de valores
+D: Envio de números
+GABARITO: B
+---
+QUESTAO: No programa onde "real calculo" foi declarado dentro de funcao inicio(), mas usado dentro de funcao operacao(real a1, real a2), qual alternativa soluciona o problema?
+A: Apagar a variável calculo
+B: Declarar a variável calculo como global
+C: Declarar a variável calculo na função inicio e na função operação
+D: Remover os parâmetros a1 e a2
+GABARITO: B
+---
+QUESTAO: Qual o valor de c apresentado no console após a execução de: inteiro c; para (c = 0; c <= 6; c++) { escreva(c, " ") } escreva("Valor final de C ", c)?
+A: Valor final de c 6
+B: Valor final de c 5
+C: Valor final de c 0
+D: Valor final de c 7
+GABARITO: D
+---
+QUESTAO: A estrutura representada no Algoritmo tipo Fluxograma abaixo (teste c >= 0 no final) é do tipo:
+IMAGEM: COLE_AQUI_O_LINK_DA_IMAGEM_Q8_TESTE3
+A: Enquanto...Faça
+B: Faça...Enquanto
+C: Se...Então
+D: Para...de...até...contador
+GABARITO: B
+---
+QUESTAO: Qual o valor de c apresentado no console após a execução de: inteiro c = 1; para (c = 2; c <= 6; c++) { escreva(c, " ") } após a frase "Os valores de C são: "?
+A: Os valores de c são: 2 3 4 5 6 7
+B: Os valores de c são: 1 2 3 4 5 6 7
+C: Os valores de c são: 2 3 4 5 6
+D: Os valores de c são: 1 2 3 4 5 6
+GABARITO: C
+---

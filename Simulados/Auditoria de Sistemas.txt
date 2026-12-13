@@ -1,0 +1,97 @@
+QUESTAO: Qual é a principal função do planejamento em auditoria?
+A: Orientar o desenvolvimento dos trabalhos e evitar surpresas.
+B: Realizar auditorias sem um cronograma definido.
+C: Conduzir a auditoria sem considerar riscos.
+D: Ignorar as mudanças no ambiente empresarial.
+GABARITO: A
+---
+QUESTAO: Por que a realização constante de auditorias é fundamental?
+A: Para aumentar as vendas rapidamente.
+B: Para evitar o uso de tecnologia na empresa.
+C: Para criar novos produtos sem pesquisa.
+D: Para diminuir falhas e fraudes nos sistemas.
+GABARITO: D
+---
+QUESTAO: Qual é o principal objetivo da auditoria de sistemas?
+A: Realizar uma auditoria externa obrigatória determinada por leis relacionadas ao setor.
+B: Implementar um sistema de gestão seguindo as normas ISO.
+C: Treinar auditores internos em departamentos de treinamento.
+D: Avaliar a eficácia, segurança e conformidade dos sistemas de TI de uma organização.
+GABARITO: D
+---
+QUESTAO: O que caracteriza a Auditoria de Sistemas de Informação?
+A: Exclusão de tecnologia no processo de auditoria.
+B: Processo contínuo de avaliação de riscos e controles.
+C: Foco exclusivo em questões financeiras.
+D: Avaliação única sem necessidade de acompanhamento.
+GABARITO: B
+---
+QUESTAO: Qual tipo de auditoria é realizada por um auditor independente?
+A: Auditoria obrigatória
+B: Auditoria externa
+C: Auditoria interna
+GABARITO: B
+---
+QUESTAO: Como a Auditoria de Sistemas contribui para a segurança da informação?
+A: Garantindo a integridade e autenticidade dos dados.
+B: Aumentando o número de usuários nos sistemas.
+C: Ignorando as diretrizes legais.
+D: Reduzindo a necessidade de treinamento para os funcionários.
+GABARITO: A
+---
+QUESTAO: O que compõe os papéis de trabalho em uma auditoria?
+A: Formulários preenchidos logicamente com informações coligidas durante o teste.
+B: Apenas anotações pessoais dos auditores sobre o processo.
+C: Relatórios finais sem evidências documentais anexadas.
+D: Documentos sem qualquer estrutura ou lógica organizacional.
+GABARITO: A
+---
+QUESTAO: Qual é o principal objetivo da Auditoria de Sistemas (foco em riscos e ativos)?
+A: Gerenciar o risco operacional e proteger os ativos da organização.
+B: Reduzir custos eliminando funcionários.
+C: Aumentar a produção sem considerar a qualidade.
+D: Criar novos sistemas sem avaliação prévia.
+GABARITO: A
+---
+QUESTAO: Qual é a relação entre a LGPD e a auditoria de sistemas?
+A: Uma empresa que conta com uma auditoria interna de sistemas está se resguardando de possíveis sanções legais.
+B: A criação e vigência da LGPD traz consigo uma oportunidade para que as empresas reavaliem a forma com que processam dados, o que significa a implementação cada vez maior de uma auditoria de sistemas nas organizações.
+C: A auditoria de sistemas é uma consequência às mudanças previstas para o cenário da segurança da informação.
+D: A LGPD prevê a realização de auditorias externas pela Autoridade Nacional de Proteção de Dados (ANPD).
+GABARITO: B
+---
+QUESTAO: Qual é o principal objetivo da LGPD (Lei Geral de Proteção de Dados)?
+A: Estabelecer regras para a regulamentação das práticas do uso de dados no ambiente digital, criando um cenário de segurança jurídica para proteger o direito à liberdade e privacidade dos usuários.
+B: Criar um cenário de segurança jurídica para proteger o direito à liberdade e privacidade dos usuários.
+C: Proporcionar mais controle ao cidadão digital no tocante ao tratamento dado às suas informações pessoais.
+D: Estabelecer regras para a regulamentação das práticas do uso de dados no ambiente digital.
+GABARITO: A
+---
+QUESTAO: O que é Auditoria de Sistemas de Informação?
+A: É uma abordagem para a criação de novos produtos.
+B: É um método de gerenciamento de projetos.
+C: É uma técnica de marketing utilizada por empresas.
+D: É o ramo da auditoria que avalia processos, operações e sistemas da organização.
+GABARITO: D
+---
+QUESTAO: O que a auditoria ajuda a identificar dentro de uma organização?
+A: Oportunidades para expandir sem planejamento.
+B: Falhas no marketing digital da empresa.
+C: Necessidade de mais funcionários em todas as áreas.
+D: Processos repetidos e custos adicionais desnecessários.
+GABARITO: D
+---
+QUESTAO: Por que a atualização do conhecimento é fundamental na auditoria?
+A: Para reduzir as horas de auditoria no período seguinte e melhorar processos.
+B: Para manter informações desatualizadas e irrelevantes.
+C: Para evitar o uso de novas tecnologias na auditoria.
+D: Para focar apenas em práticas tradicionais de auditoria.
+GABARITO: A
+---
+QUESTAO: O que envolve a revisão dos papéis de trabalho na auditoria?
+A: Garantir que todos os passos da auditoria sejam concluídos corretamente.
+B: Ignorar as falhas identificadas durante o processo.
+C: Eliminar documentos que não sejam relevantes para a auditoria.
+D: Fazer uma revisão superficial dos documentos apresentados.
+GABARITO: A
+---
