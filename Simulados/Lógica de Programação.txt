@@ -176,3 +176,114 @@ C: I: Enquanto...Faça | II: Para...de...até...contador | III: Faça...Enquanto
 D: I: Para...de...até...contador | II: Faça...Enquanto | III: Enquanto...Faça
 GABARITO: A
 ---
+QUESTAO: A estrutura representada no Algoritmo tipo Fluxograma abaixo (C <= 4 no início) é do tipo:
+IMAGEM: https://github.com/Galileu-91/Galilei-bot/blob/main/imagens/LDP_image12.png?raw=true
+A: Se...Então
+B: Enquanto... Faça
+C: Para...de...até...contador
+D: Faça... Enquanto
+GABARITO: B
+---
+QUESTAO: Qual o valor de c que será apresentado no console após a execução do pseudocódigo abaixo após a frase "Os valores de C são: "?
+IMAGEM: https://github.com/Galileu-91/Galilei-bot/blob/main/imagens/LDP_image13.png?raw=true
+A: Os valores de c são: 0 1 2 3 4 5 6
+B: Os valores de c são: 1 2 3 4 5 6 7
+C: Os valores de c são: 0 1 2 3 4 5 6 7
+D: Os valores de c são: 1 2 3 4 5 6
+GABARITO: A
+---
+QUESTAO: Sintaxe em lógica e programação de computadores:
+A: É o tipo de variável que será utilizado
+B: É a maneira correta de se escrever um comando ou uma instrução
+C: É um tipo de linguagem que facilita o entendimento de fluxo
+D: É a maneira de se escrever um comentário
+GABARITO: B
+---
+QUESTAO: Escolha a frase que NÃO se aplica a comentários que podem ser colocados em algoritmos, normalmente precedidos de duas barras inclinadas em pseudocódigos:
+A: Servem para escrever observações que não serão executadas pelo programa.
+B: Servem para que o programa execute aquela linha preferencialmente.
+C: Servem para comentar áreas do programa como declaração de variáveis.
+D: São utilizadas pelos programadores para impedir que determinadas linhas de um programa sejam executadas. Esta operação é muito utilizada quando se está desenvolvendo um código.
+GABARITO: B
+---
+QUESTAO: Escolha a frase que melhor se aplica ao procedimento de Indentação:
+A: É uma maneira de comentar comandos que se deseja suprimir durante a execução do programa
+B: É um truque que permite eliminar determinadas linhas de programa
+C: É a maneira correta de escrever o código para que ele seja executado sem erro
+D: É uma maneira de escrever um pseudocódigo de maneira a facilitar a visualização dos elementos do código
+GABARITO: D
+---
+QUESTAO: Associe as unidades da máquina de Herman Hollerith que ainda são presentes em ambientes computacionais atuais aos seus nomes:
+I - Unidade de controle
+II - Unidade de saída
+III - Unidade de memória para armazenar as informações
+IV - Unidade lógica aritmética
+V - Unidade de entrada de dados
+A: I: UC | II: Output | III: Memória | IV: ULA | V: Input
+B: I: ULA | II: Input | III: Memória | IV: UC | V: Output
+C: I: UC | II: Input | III: Memória | IV: ULA | V: Output
+D: I: ULA | II: Output | III: Memória | IV: UC | V: Input
+GABARITO: A
+---
+QUESTAO: Associe os cientistas às suas criações:
+I - Máquina de somar
+II - Máquina analítica
+III - Máquina capaz de separar, contar e catalogar dados
+A: I: Blaise Pascal | II: Charles Babbage | III: Herman Hollerith
+B: I: Charles Babbage | II: Blaise Pascal | III: Herman Hollerith
+C: I: Blaise Pascal | II: Herman Hollerith | III: Charles Babbage
+D: I: Herman Hollerith | II: Charles Babbage | III: Blaise Pascal
+GABARITO: A
+---
+QUESTAO: Associe as palavras ao seu significado:
+I - Linguagem intermediária entre a linguagem natural e uma linguagem de programação
+II - Representação gráfica que utiliza formas geométricas
+III - Resultado de um trabalho deste curso feito no Portugol Studio
+A: I: Pseudocódigo | II: Fluxograma | III: Pseudocódigo
+B: I: Fluxograma | II: Pseudocódigo | III: Algoritmo
+C: I: Código de máquina | II: Fluxograma | III: Pseudocódigo
+D: I: Pseudocódigo | II: Pseudocódigo | III: Fluxograma
+GABARITO: A
+---
+QUESTAO: A linha de comando abaixo foi escrita em Portugol Studio: escreva ("Bom dia", nomeUsuario, ", da cidade de ", cidadeUsuario, ", seja bem vindo ao nosso curso"). Qual das linhas abaixo pode ser uma informação que surgirá na tela de execução?
+A: Bom diaJosé, da cidade deSantos, seja bem vindo ao nosso curso
+B: Bom dia José, da cidade de Santos, seja bem vindo ao nosso curso
+C: Bom diaSantos, da cidade deJosé, seja bem vindo ao nosso curso
+D: Bom dia nomeUsuario, da cidade de cidadeUsuario, seja bem vindo ao nosso curso
+GABARITO: A
+---
+QUESTAO: Escolha as palavras que melhor completam a frase abaixo: Métodos ______ vão do geral para o particular, enquanto que métodos ______ vão do particular para o geral.
+A: dedutivos --- intuitivos
+B: dedutivos --- indutivos
+C: indutivos --- dedutivos
+D: intuitivos --- indutivos
+GABARITO: B
+---
+QUESTAO: Escolha as palavras que melhor completam a frase abaixo: Enquanto que o ______ era um computador totalmente eletrônico que não trabalhava com base binária, o ______ trabalhava com base binária com ampla utilização de lógica Booleana.
+A: ENIAC --- EDVAC
+B: Mark 1 --- EDVAC
+C: Máquina Analítica --- ENIAC
+D: ENIAC --- Mark 1
+GABARITO: A
+---
+QUESTAO: Algoritmos do tipo Fluxograma podem ser feitos de diversas maneiras. Escolha qual das abaixo citadas NÃO se aplica à elaboração de Fluxogramas:
+A: Microsoft Visio
+B: Bloco de notas do Windows
+C: Flowgorithm
+D: Microsoft PowerPoint
+GABARITO: B
+---
+QUESTAO: A operação de concatenar duas informações no Flowgorithm e no Portugol Studio são feitas respectivamente por:
+A: , e &
+B: & e ,
+C: & e &
+D: % e &
+GABARITO: B
+---
+QUESTAO: O estudo das condições que nos permite afirmar que um raciocínio é correto é denominado de:
+A: Lógica.
+B: Estruturação.
+C: Elementação.
+D: Intuição.
+GABARITO: A
+---
