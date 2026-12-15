@@ -95,3 +95,178 @@ C: Eliminar documentos que não sejam relevantes para a auditoria.
 D: Fazer uma revisão superficial dos documentos apresentados.
 GABARITO: A
 ---
+QUESTAO: A avaliação periódica de uma Política de Segurança tem como objetivo:
+A: Compartilhar informações com todos os colaboradores
+B: Eliminar dados desnecessários de redes internas
+C: Aumentar a quantidade de dados armazenados
+D: Atualizar a política em conformidade com as novas ameaças
+GABARITO: D
+---
+QUESTAO: A etapa de planejamento de uma PSI inclui:
+A: Criação de novos softwares de segurança.
+B: Implementação de sistemas financeiros.
+C: Definir processos e tarefas para garantir a segurança.
+D: Avaliação de desempenho dos colaboradores
+GABARITO: C
+---
+QUESTAO: Disponibilidade na segurança da informação significa:
+A: Manter os dados offline para evitar ameaças.
+B: Garantir o acesso aos dados sempre que necessário.
+C: Restrição de acesso a informações confidenciais.
+D: Manter dados inacessíveis por questões de segurança.
+GABARITO: B
+---
+QUESTAO: Um dos componentes principais de uma Política de Segurança é:
+A: Gerenciamento de dados financeiros.
+B: Controle de acesso.
+C: Revisão de contratos anuais.
+D: Manutenção de servidores.
+GABARITO: B
+---
+QUESTAO: Testes de penetração como Nmap e Nessus são usados para:
+A: Coletar dados financeiros.
+B: Revisar políticas internas de empresas.
+C: Criar inventários de software.
+D: Identificar vulnerabilidades em sistemas de segurança.
+GABARITO: D
+---
+QUESTAO: A classificação de informações em uma empresa ajuda a:
+A: Automatizar a análise de dados.
+B: Melhorar o desempenho financeiro.
+C: Definir níveis de acesso de colaboradores aos dados.
+D: Organizar fluxos de trabalho entre setores.
+GABARITO: C
+---
+QUESTAO: A plataforma Splunk é conhecida por:
+A: Gerar gráficos financeiros complexos.
+B: Facilitar a comunicação entre equipes de TI.
+C: Analisar dados em tempo real, especialmente logs de sistemas.
+D: Realizar auditorias fiscais automáticas.
+GABARITO: C
+---
+QUESTAO: O monitoramento contínuo no contexto de auditoria se refere a:
+A: Identificação e resposta a problemas em tempo real.
+B: Revisão de dados uma vez ao ano.
+C: Coleta de dados periodicamente
+D: Auditoria após a conclusão do período fiscal.
+GABARITO: A
+---
+QUESTAO: O Wireshark é uma ferramenta destinada a:
+A: Captura e análise de tráfego de rede.
+B: Gestão de auditoria interna.
+C: Coleta de dados de clientes.
+D: Gerenciamento de projetos de TI.
+GABARITO: A
+---
+QUESTAO: A integridade de dados se refere à:
+A: Abertura de dados para revisão pública.
+B: Preservação da originalidade e confiabilidade da informação.
+C: Substituição periódica de dados antigos.
+D: Compartilhamento livre de informações entre setores.
+GABARITO: B
+---
+QUESTAO: Um benefício de uma Política de Segurança da Informação bem implementada é:
+A: Armazenamento de dados financeiros de longo prazo.
+B: Compartilhamento irrestrito de informações entre departamentos.
+C: Exclusão automática de dados confidenciais.
+D: Redução de riscos e aumento da transparência.
+GABARITO: D
+---
+QUESTAO: A ferramenta ACL é amplamente utilizada para:
+A: Auditoria de dados e análise de grandes volumes de informações
+B: Desenvolvimento de softwares
+C: Comunicação interna entre equipes
+D: Criação de gráficos financeiros
+GABARITO: A
+---
+QUESTAO: O conceito de confidencialidade na segurança da informação implica:
+A: Garantir que apenas pessoas autorizadas tenham acesso aos dados.
+B: Tornar todas as informações acessíveis a qualquer colaborador.
+C: Compartilhar dados com terceiros para análise.
+D: Armazenar todas as informações em redes abertas.
+GABARITO: A
+---
+QUESTAO: O IDEA é uma ferramenta essencial para:
+A: Criação de políticas de segurança.
+B: Extração e análise de grandes volumes de dados.
+C: Gestão de projetos.
+D: Monitoramento de redes sociais.
+GABARITO: B
+---
+QUESTAO: O treinamento de colaboradores em relação à PSI é importante para:
+A: Garantir a compreensão e o cumprimento das políticas.
+B: Monitorar a comunicação entre setores.
+C: Manter todos os sistemas offline.
+D: Garantir o acesso irrestrito a dados sensíveis.
+GABARITO: A
+---
+QUESTAO: Durante uma auditoria de sistemas, o planejamento envolve:
+A: Definir os objetivos, escopo, cronograma e equipe.
+B: Implementar todas as mudanças recomendadas.
+C: Coletar evidências e fazer testes de vulnerabilidades.
+D: Treinar os colaboradores para lidar com crises.
+GABARITO: A
+---
+QUESTAO: A gestão do tempo é uma habilidade comportamental importante para:
+A: Criar campanhas de marketing digital.
+B: Gerenciar várias auditorias simultaneamente.
+C: Implementar sistemas de TI mais rápidos.
+D: Desenvolver novos processos de produção.
+GABARITO: B
+---
+QUESTAO: A etapa de identificação de atividades críticas no PCN tem como objetivo:
+A: Identificar todas as áreas que podem ser afetadas.
+B: Planejar as atividades para depois do desastre.
+C: Diferenciar atividades mais ou menos vitais.
+D: Aumentar a segurança de todos os sistemas.
+GABARITO: C
+---
+QUESTAO: Um auditor de sistemas deve ter pensamento crítico para:
+A: Criar sistemas de backup de dados.
+B: Definir novas estratégias de vendas.
+C: Avaliar dados e identificar anomalias ou fraudes.
+D: Melhorar a comunicação entre departamentos.
+GABARITO: C
+---
+QUESTAO: O relatório de auditoria tem como finalidade:
+A: Implementar todas as mudanças identificadas no relatório.
+B: Revisar as atividades não críticas.
+C: Comunicar mudanças no planejamento da empresa.
+D: Apresentar os achados à administração e sugerir melhorias.
+GABARITO: D
+---
+QUESTAO: Um dos principais componentes da avaliação e documentação em auditorias de sistemas é:
+A: Avaliar a qualidade dos contratos empresariais.
+B: Documentar os achados e classificá-los por severidade.
+C: Reduzir o tempo de inatividade da equipe.
+D: Implementar mudanças nos sistemas sem aprovação.
+GABARITO: B
+---
+QUESTAO: A segurança da informação como habilidade de um auditor envolve:
+A: Abertura de dados para auditorias externas.
+B: Desenvolvimento de novos sistemas operacionais.
+C: Princípios de confidencialidade, integridade e disponibilidade.
+D: Habilidades em análise de dados financeiros.
+GABARITO: C
+---
+QUESTAO: Uma das áreas críticas que geralmente precisa estar no Plano de Continuidade de Negócios é:
+A: A área de marketing.
+B: A equipe de logística.
+C: O setor de vendas.
+D: O departamento de TI.
+GABARITO: D
+---
+QUESTAO: A execução da auditoria de sistemas inclui:
+A: Análise de mercado e concorrência.
+B: Revisão de contratos e análise financeira.
+C: Treinamento de equipe para gestão de crise.
+D: Coleta de dados, testes de controles e análise.
+GABARITO: D
+---
+QUESTAO: Entre as habilidades técnicas necessárias para um auditor de sistemas está:
+A: Habilidade em negociação de contratos.
+B: Gestão de equipes multidisciplinares.
+C: Desenvolvimento de marketing digital.
+D: Conhecimento em segurança da informação.
+GABARITO: D
+---
